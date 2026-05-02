@@ -1,11 +1,6 @@
 import java.util.ArrayList;
 
-/**
- * Write a description of class CartesianController here.
- *
- * @author (your name)
- * @version (a version number or a date)
- */
+
 public class CartesianController
 {
     public static ArrayList<ArrayList<String>> cartesianProduct(ArrayList<String> set1, ArrayList<String> set2){
